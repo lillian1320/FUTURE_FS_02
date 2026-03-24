@@ -1,0 +1,43 @@
+# PHP
+*.php~
+*.log
+*.lock
+
+# XAMPP / Local
+xampp/
+htdocs/
+/tmp/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Env
+.env
+config.local.php
+
+# Uploads
+uploads/
+images/uploads/
+
+# Cache
+cache/
